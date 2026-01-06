@@ -1,37 +1,78 @@
-# Blazink
+# Blazink# Blazink
 
-> Transformando ideas en experiencias digitales excepcionales
 
-![Blazink Banner](https://img.shields.io/badge/Blazink-Premium%20Apps-667eea?style=for-the-badge&logo=lightning&logoColor=white)
 
-## 🚀 Acerca de Blazink
+> Creamos apps que importan> Transformando ideas en experiencias digitales excepcionales
 
-Blazink es una empresa especializada en el desarrollo de aplicaciones móviles y web premium. Creamos soluciones digitales innovadoras que ayudan a las empresas a destacar en el mundo digital.
 
-### ✨ Nuestros Servicios
 
-- **📱 Aplicaciones Móviles**: Apps nativas y multiplataforma para iOS y Android
-- **💻 Aplicaciones Web**: Plataformas web modernas, rápidas y escalables
-- **🎯 Consultoría Digital**: Estrategia, arquitectura y mentoría técnica
+## 🚀 Acerca de Blazink![Blazink Banner](https://img.shields.io/badge/Blazink-Premium%20Apps-667eea?style=for-the-badge&logo=lightning&logoColor=white)
+
+
+
+Estamos construyendo experiencias digitales excepcionales. Aplicaciones móviles y web que la gente ama usar.## 🚀 Acerca de Blazink
+
+
+
+## 🎨 Desarrollo del Sitio WebBlazink es una empresa especializada en el desarrollo de aplicaciones móviles y web premium. Creamos soluciones digitales innovadoras que ayudan a las empresas a destacar en el mundo digital.
+
+
+
+Sitio web minimalista construido con:### ✨ Nuestros Servicios
+
+
+
+- **HTML5**: Estructura simple y limpia- **📱 Aplicaciones Móviles**: Apps nativas y multiplataforma para iOS y Android
+
+- **SCSS**: Estilos minimalistas- **💻 Aplicaciones Web**: Plataformas web modernas, rápidas y escalables
+
+- **Vite**: Compilador ultrarrápido- **🎯 Consultoría Digital**: Estrategia, arquitectura y mentoría técnica
+
+- **Bun**: Package manager de alto rendimiento
 
 ## 🛠️ Tecnologías que Utilizamos
 
+### Instalación y Desarrollo
+
 ### Frontend
-- React, Vue.js, Next.js
-- TypeScript
+
+```bash
+
+# Instalar dependencias- React, Vue.js, Next.js
+
+bun install- TypeScript
+
 - Tailwind CSS
 
-### Mobile
-- React Native
-- Flutter
-- Swift & Kotlin
+# Iniciar servidor de desarrollo
 
-### Backend
-- Node.js
+bun run dev### Mobile
+
+
+
+# Compilar para producción- React Native
+
+bun run build- Flutter
+
+```- Swift & Kotlin
+
+
+
+## 📧 Contacto### Backend
+
+
+
+**Email**: [contact@blazink.com](mailto:contact@blazink.com)- Node.js
+
 - Python
-- PostgreSQL & MongoDB
 
-### Cloud & DevOps
+---- PostgreSQL & MongoDB
+
+
+
+**Blazink © 2026**### Cloud & DevOps
+
+
 - AWS
 - Docker & Kubernetes
 - CI/CD
