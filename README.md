@@ -1,26 +1,14 @@
 # Blazink# Blazink
 
-
-
 > Creamos apps que importan> Transformando ideas en experiencias digitales excepcionales
-
-
 
 ## 🚀 Acerca de Blazink![Blazink Banner](https://img.shields.io/badge/Blazink-Premium%20Apps-667eea?style=for-the-badge&logo=lightning&logoColor=white)
 
-
-
 Estamos construyendo experiencias digitales excepcionales. Aplicaciones móviles y web que la gente ama usar.## 🚀 Acerca de Blazink
-
-
 
 ## 🎨 Desarrollo del Sitio WebBlazink es una empresa especializada en el desarrollo de aplicaciones móviles y web premium. Creamos soluciones digitales innovadoras que ayudan a las empresas a destacar en el mundo digital.
 
-
-
 Sitio web minimalista construido con:### ✨ Nuestros Servicios
-
-
 
 - **HTML5**: Estructura simple y limpia- **📱 Aplicaciones Móviles**: Apps nativas y multiplataforma para iOS y Android
 
@@ -36,7 +24,7 @@ Sitio web minimalista construido con:### ✨ Nuestros Servicios
 
 ### Frontend
 
-```bash
+````bash
 
 # Instalar dependencias- React, Vue.js, Next.js
 
@@ -101,7 +89,7 @@ bun run build
 
 # Vista previa de la compilación
 bun run preview
-```
+````
 
 ## 📦 Scripts Disponibles
 

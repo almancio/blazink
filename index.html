@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,14 +7,28 @@
     <title>Blazink</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/src/styles/main.scss">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/styles/main.css">
 </head>
-<body>
-    <div class="container">
-        <main class="hero">
-            <div class="logo">
-                <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<body class="bg-black text-white antialiased overflow-x-hidden">
+    <!-- Grid Background -->
+    <div class="fixed inset-0 -z-10">
+        <div class="absolute inset-0 bg-gradient-to-br from-black via-zinc-950 to-black"></div>
+        <div class="absolute inset-0 bg-[linear-gradient(to_right,#1a1a1a_1px,transparent_1px),linear-gradient(to_bottom,#1a1a1a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_50%,#000_70%,transparent_100%)]"></div>
+    </div>
+
+    <!-- Gradient Orbs -->
+    <div class="fixed inset-0 -z-10 overflow-hidden">
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-purple-600/20 rounded-full blur-[128px] animate-pulse"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-600/20 rounded-full blur-[128px] animate-pulse" style="animation-delay: 2s;"></div>
+    </div>
+
+    <!-- Content -->
+    <main class="relative min-h-screen flex items-center justify-center px-6 py-24">
+        <div class="max-w-4xl mx-auto text-center space-y-8">
+            <!-- Logo -->
+            <div class="inline-flex items-center gap-3 mb-8 animate-fade-in">
+                <svg viewBox="0 0 40 40" fill="none" class="w-10 h-10" xmlns="http://www.w3.org/2000/svg">
                     <path d="M20 0L38 10V30L20 40L2 30V10L20 0Z" fill="url(#gradient1)"/>
                     <path d="M20 10L30 15V25L20 30L10 25V15L20 10Z" fill="white" opacity="0.9"/>
                     <defs>
@@ -24,29 +38,57 @@
                         </linearGradient>
                     </defs>
                 </svg>
-                <span>Blazink</span>
+                <span class="text-xl font-semibold bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+                    Blazink
+                </span>
             </div>
 
-            <h1>Creamos apps que importan</h1>
-            
-            <p class="subtitle">
-                Estamos construyendo experiencias digitales excepcionales.<br>
-                Aplicaciones móviles y web que la gente ama usar.
+            <!-- Heading -->
+            <h1 class="text-5xl md:text-7xl font-bold tracking-tight animate-fade-in-up" style="animation-delay: 0.1s;">
+                Creamos apps<br/>que <span class="bg-gradient-to-r from-purple-400 via-pink-400 to-purple-400 bg-clip-text text-transparent bg-[length:200%_auto] animate-gradient">importan</span>
+            </h1>
+
+            <!-- Description -->
+            <p class="text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto leading-relaxed animate-fade-in-up" style="animation-delay: 0.2s;">
+                Estamos construyendo experiencias digitales excepcionales. Aplicaciones móviles y web que la gente ama usar.
             </p>
 
-            <a href="mailto:contact@blazink.com" class="cta">
-                Hablemos
-                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
-                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                </svg>
-            </a>
-
-            <div class="contact">
-                <a href="mailto:contact@blazink.com">contact@blazink.com</a>
+            <!-- CTA -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 animate-fade-in-up" style="animation-delay: 0.3s;">
+                <a 
+                    href="mailto:contact@blazink.com" 
+                    class="group relative inline-flex items-center justify-center gap-2 px-8 py-4 bg-white text-black font-medium rounded-full overflow-hidden transition-all hover:scale-105 active:scale-95"
+                >
+                    <span class="relative z-10">Hablemos</span>
+                    <svg class="relative z-10 w-4 h-4 transition-transform group-hover:translate-x-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                    <div class="absolute inset-0 bg-gradient-to-r from-purple-400 to-pink-400 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+                </a>
             </div>
-        </main>
+
+            <!-- Contact -->
+            <div class="pt-8 animate-fade-in-up" style="animation-delay: 0.4s;">
+                <a 
+                    href="mailto:contact@blazink.com" 
+                    class="inline-flex items-center gap-2 text-sm text-zinc-500 hover:text-zinc-300 transition-colors group"
+                >
+                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    <span class="group-hover:underline">contact@blazink.com</span>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Subtle Badge -->
+    <div class="fixed bottom-8 left-1/2 -translate-x-1/2 animate-fade-in" style="animation-delay: 0.5s;">
+        <div class="px-4 py-2 bg-zinc-900/50 backdrop-blur-sm border border-zinc-800 rounded-full text-xs text-zinc-500">
+            En desarrollo
+        </div>
     </div>
 
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/main.ts"></script>
 </body>
 </html>
