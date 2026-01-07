@@ -1,95 +1,104 @@
-# Blazink# Blazink
+# Blazink
 
-> Creamos apps que importan> Transformando ideas en experiencias digitales excepcionales
+> Creamos apps que importan
 
-## 🚀 Acerca de Blazink![Blazink Banner](https://img.shields.io/badge/Blazink-Premium%20Apps-667eea?style=for-the-badge&logo=lightning&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![Version](https://img.shields.io/badge/version-1.0.0-green.svg)
 
-Estamos construyendo experiencias digitales excepcionales. Aplicaciones móviles y web que la gente ama usar.## 🚀 Acerca de Blazink
+## 🚀 Acerca de Blazink
 
-## 🎨 Desarrollo del Sitio WebBlazink es una empresa especializada en el desarrollo de aplicaciones móviles y web premium. Creamos soluciones digitales innovadoras que ayudan a las empresas a destacar en el mundo digital.
+Blazink es una empresa de desarrollo de aplicaciones móviles y web premium. Creamos experiencias digitales excepcionales que resuelven problemas reales.
 
-Sitio web minimalista construido con:### ✨ Nuestros Servicios
+### ✨ Servicios
 
-- **HTML5**: Estructura simple y limpia- **📱 Aplicaciones Móviles**: Apps nativas y multiplataforma para iOS y Android
+- 📱 **Aplicaciones Móviles** - iOS y Android nativos
+- 💻 **Plataformas Web** - Rápidas y escalables
+- ⚡ **Diseño Premium** - Interfaces que destacan
 
-- **SCSS**: Estilos minimalistas- **💻 Aplicaciones Web**: Plataformas web modernas, rápidas y escalables
+## 🛠️ Stack Tecnológico del Sitio
 
-- **Vite**: Compilador ultrarrápido- **🎯 Consultoría Digital**: Estrategia, arquitectura y mentoría técnica
+- **HTML5** - Estructura semántica optimizada para SEO
+- **Tailwind CSS v4** - Estilos con modo claro/oscuro
+- **TypeScript** - Type-safe JavaScript
+- **Vite** - Compilador ultrarrápido
+- **Bun** - Package manager de alto rendimiento
 
-- **Bun**: Package manager de alto rendimiento
+## 🎨 Características
 
-## 🛠️ Tecnologías que Utilizamos
+- ✅ **SEO optimizado** con meta tags completos
+- ✅ **Structured Data** (JSON-LD) para búsqueda
+- ✅ **Open Graph** para redes sociales
+- ✅ **Twitter Cards** integradas
+- ✅ **Tema claro/oscuro** con detección de sistema
+- ✅ **100% responsive** - Mobile-first
+- ✅ **Animaciones fluidas** con CSS
+- ✅ **Accesibilidad** (ARIA labels)
+- ✅ **Performance optimizado**
 
-### Instalación y Desarrollo
-
-### Frontend
-
-````bash
-
-# Instalar dependencias- React, Vue.js, Next.js
-
-bun install- TypeScript
-
-- Tailwind CSS
-
-# Iniciar servidor de desarrollo
-
-bun run dev### Mobile
-
-
-
-# Compilar para producción- React Native
-
-bun run build- Flutter
-
-```- Swift & Kotlin
-
-
-
-## 📧 Contacto### Backend
-
-
-
-**Email**: [contact@blazink.com](mailto:contact@blazink.com)- Node.js
-
-- Python
-
----- PostgreSQL & MongoDB
-
-
-
-**Blazink © 2026**### Cloud & DevOps
-
-
-- AWS
-- Docker & Kubernetes
-- CI/CD
-
-## 🎨 Desarrollo del Sitio Web
-
-Este sitio web está construido con:
-
-- **HTML5**: Estructura semántica moderna
-- **SCSS**: Estilos avanzados con variables y mixins
-- **JavaScript Vanilla**: Interactividad fluida sin frameworks
-- **Vite**: Compilador ultrarrápido
-- **Bun**: Package manager de alto rendimiento
-
-### Instalación y Desarrollo
+## 🚀 Desarrollo
 
 ```bash
 # Instalar dependencias
 bun install
 
-# Iniciar servidor de desarrollo
+# Servidor de desarrollo (http://localhost:3000)
 bun run dev
 
 # Compilar para producción
 bun run build
 
-# Vista previa de la compilación
+# Vista previa de producción
 bun run preview
-````
+```
+
+## 🎯 SEO Features
+
+### Meta Tags
+
+- Title optimizado con keywords
+- Description detallada
+- Keywords relevantes
+- Canonical URL
+- Robots meta tags
+
+### Social Media
+
+- Open Graph completo (título, descripción, imagen, tipo)
+- Twitter Cards para mejor compartición
+- Imágenes optimizadas para redes
+
+### Structured Data
+
+- Organization schema (JSON-LD)
+- ContactPoint con email
+- Social media links
+- Logo y descripción
+
+### Performance
+
+- Preconnect a Google Fonts
+- Lazy loading de recursos
+- CSS/JS optimizado y minificado
+- Imágenes responsive
+
+## 🌓 Sistema de Temas
+
+El sitio incluye tres opciones de tema:
+
+- **Sistema** - Detecta preferencia del SO automáticamente
+- **Claro** - Tema light mode con fondo blanco
+- **Oscuro** - Tema dark mode con fondo negro
+
+La preferencia se guarda en localStorage y persiste entre sesiones.
+
+## 📧 Contacto
+
+**Email**: [contact@blazink.com](mailto:contact@blazink.com)
+
+---
+
+**Blazink © 2026** - Desarrollo de Apps Premium
+`
 
 ## 📦 Scripts Disponibles
 

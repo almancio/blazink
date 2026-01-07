@@ -1,5 +1,13 @@
 @import "tailwindcss";
 
+@theme {
+  --color-brand: #0ea5e9;
+  --color-brand-dark: #0284c7;
+  --animate-gradient: gradient 3s ease infinite;
+  --animate-float: float 20s ease-in-out infinite;
+  --animate-float-delayed: float-delayed 25s ease-in-out infinite;
+}
+
 @layer utilities {
   /* Noise texture */
   .bg-noise {
@@ -8,7 +16,8 @@
 
   /* Floating animation for orbs */
   @keyframes float {
-    0%, 100% {
+    0%,
+    100% {
       transform: translate(0, 0) scale(1);
     }
     33% {
@@ -20,7 +29,8 @@
   }
 
   @keyframes float-delayed {
-    0%, 100% {
+    0%,
+    100% {
       transform: translate(0, 0) scale(1);
     }
     33% {
@@ -61,7 +71,8 @@
   }
 
   @keyframes gradient {
-    0%, 100% {
+    0%,
+    100% {
       background-position: 0% 50%;
     }
     50% {
